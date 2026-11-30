@@ -1,0 +1,10 @@
+:root { color-scheme: light; font-family: Inter, system-ui, sans-serif; color: #182b27; background: #f4f8f5; }
+body { margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 28px 24px 48px; line-height: 1.75; }
+header { display: flex; align-items: center; gap: 16px; font-weight: 650; }
+header img { border-radius: 15px; }
+h1 { margin: 28px 0 18px; line-height: 1.25; font-size: clamp(1.8rem, 6vw, 2.6rem); }
+h2 { margin: 30px 0 5px; font-size: 1.15rem; }
+p { margin: 0 0 12px; }
+a { color: #15574c; text-underline-offset: 3px; overflow-wrap: anywhere; }
+footer { margin-top: 32px; border-top: 1px solid #cadbd3; padding-top: 20px; }
